@@ -80,11 +80,15 @@
     <h3>Metadata we can see</h3>
     <p>Because encrypted content still has to be routed and delivered, our servers necessarily see:</p>
     <ul>
+      <li>Your display name, and the names of your prayer groups</li>
       <li>Who you share with, and your group membership</li>
+      <li>Labels you give a partner, such as Family or Friends</li>
       <li>Invite records and join-request records</li>
       <li>Timestamps — when you create, edit, share, or pray about something</li>
       <li>The category and urgency labels you attach to a prayer</li>
+      <li>Who a prayer is for and how long it lasts, if you choose those options</li>
       <li>Whether you have marked a prayer answered, and when</li>
+      <li>Who tapped that they are praying or celebrating, even when the app hides their name from others</li>
       <li>Tags you add to a praise report</li>
       <li>Any note you type when you report something to a group leader</li>
       <li>Your account record and your device records</li>
@@ -104,12 +108,12 @@
     <p>
       No third-party analytics. No crash reporting. No advertising identifiers. No
       third-party trackers or SDKs beyond the Google Firebase services described in
-      Section 3 and Google's barcode scanner.
+      Section 3 and, on Android, Google's barcode scanner.
     </p>
     <p>
-      Google's Firebase components and its barcode scanner, which reads invite QR codes,
-      may send Google limited technical and usage information. QR codes are read on your
-      device and the scanned content is not sent to Google.
+      Google's Firebase components, and on Android its barcode scanner, which reads
+      invite QR codes, may send Google limited technical and usage information. QR codes
+      are read on your device and the scanned content is not sent to Google.
     </p>
 
     <h2>2. How We Use Your Information</h2>
@@ -211,14 +215,18 @@
     <h2>7. Content Moderation</h2>
     <p>Because your content is end-to-end encrypted, we cannot proactively review it.</p>
     <p>
-      When you report a prayer, encouragement, or comment inside a group, the report is
-      sent to that group's leader — not to us — and it contains a reference to the
-      reported item, the reason you selected, a timestamp, and any note you choose to
-      type. That note is not end-to-end encrypted, so please do not copy private prayer
-      content into it.
+      When you report a prayer inside a group, the report identifies you and the person
+      you are reporting. It also contains a reference to the prayer, the reason you
+      selected, a timestamp, and any note you choose to type. That note is not end-to-end
+      encrypted, so please do not copy private prayer content into it.
       <strong>The report does not automatically include a copy of the content</strong>,
       because we cannot read it and neither can our servers. Reports are retained within
       the group.
+    </p>
+    <p>
+      Reports go to the group's leader, who decides what to do. They are stored on our
+      servers so the leader can read them, but we do not run a moderation team that
+      reviews them.
     </p>
 
     <h2>8. Children's Privacy</h2>
